@@ -7,6 +7,7 @@ const privateServices = [
     "bazarr",
     "minio",
     "finance",
+    "finance-new",
     "copyparty",
 ];
 
