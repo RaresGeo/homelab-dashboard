@@ -9,6 +9,7 @@ const privateServices = [
     "finance",
     "finance-new",
     "copyparty",
+    "immich"
 ];
 
 const publicServices = [
